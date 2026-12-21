@@ -1,0 +1,13 @@
+{
+  "name": "employee-payroll-aggregation",
+  "version": "1.0.0",
+  "description": "MongoDB employee payroll and aggregation practical",
+  "main": "employee.js",
+  "scripts": {
+    "start": "node employee.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.12.0"
+  }
+}
